@@ -1,0 +1,33 @@
+<view class="container">
+  <text class="title">计划配置</text>
+  
+  <text>训练名称:</text>
+  <input class="input" value="{{planName}}" bindinput="onPlanNameInput" placeholder="输入训练名称"/>
+
+  <text>功能选择:</text>
+  <picker mode="selector" range="{{functionOptions}}" bindchange="onFunctionChange">
+    <view class="picker">{{selectedFunction}}</view>
+  </picker>
+
+  <text>时间使用:</text>
+  <picker mode="selector" range="{{timeOptions}}" bindchange="onTimeChange">
+    <view class="picker">{{selectedTime}}</view>
+  </picker>
+
+  <text>阈值 (1-5):</text>
+  <picker mode="selector" range="{{thresholdOptions}}" bindchange="onThresholdChange">
+    <view class="picker">{{selectedThreshold}}</view>
+  </picker>
+
+  <text>重复次数:</text>
+  <picker mode="selector" range="{{repeatOptions}}" bindchange="onRepeatChange">
+    <view class="picker">{{selectedRepeat}}</view>
+  </picker>
+
+  <text>计划持续时间:</text>
+  <picker mode="selector" range="{{durationOptions}}" bindchange="onDurationChange">
+    <view class="picker">{{selectedDuration}}</view>
+  </picker>
+
+  <button bindtap="savePlan">保存计划</button>
+</view>

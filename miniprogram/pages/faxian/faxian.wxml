@@ -1,0 +1,72 @@
+<!--pages/faxian/faxian.wxml-->
+<!--轮播图-->
+<view class="banner">
+  <swiper bindchange="swiperChange" autoplay="true" interval="4000" circular="true">
+    <swiper-item>
+      <image src="../../images/banner.jpg"></image>
+      <view class="info">图片1</view>
+    </swiper-item>
+     <swiper-item>
+      <image src="../../images/banner.jpg"></image>
+       <view class="info">图片2</view>
+    </swiper-item>
+     <swiper-item>
+      <image src="../../images/banner.jpg"></image>
+       <view class="info">图片3</view>
+    </swiper-item>
+  </swiper>
+</view>
+
+<!--子链接-->
+<view class="list">
+  <view class="title">标题</view>
+  <view class="wrapper">    
+    <image src='../../images/list.jpg'></image>
+    <view class="info">
+      <view class="desc">子标题</view>
+      <view class="readyNum"><text>1230</text>阅读</view>
+    </view>
+  </view> 
+</view>
+
+<view class="list">
+  <view class="title">标题</view>
+  <view class="wrapper">    
+    <image src='../../images/list.jpg'></image>
+    <view class="info">
+      <view class="desc">子标题</view>
+      <view class="readyNum"><text>1230</text>阅读</view>
+    </view>
+  </view> 
+</view>
+
+<view class="list">
+  <view class="title">标题</view>
+  <view class="wrapper">    
+    <image src='../../images/list.jpg'></image>
+    <view class="info">
+      <view class="desc">子标题</view>
+      <view class="readyNum"><text>1230</text>阅读</view>
+    </view>
+  </view> 
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+<!--跳转
+<view class="list" wx:for='{{listArr}}' wx:key='index'>
+	<navigator url='../faxianDetail/faxianDetail'>
+
+		
+
+	</navigator>
+</view> -->

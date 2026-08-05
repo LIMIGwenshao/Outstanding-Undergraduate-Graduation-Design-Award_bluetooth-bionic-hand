@@ -1,0 +1,46 @@
+<view class="container">
+  <text class="title">遥控器</text>
+  
+  <view class="remote-controls">
+    <text>功能选择:</text>
+    <picker mode="selector" range="{{functionOptions}}" bindchange="onFunctionChange">
+      <view class="picker">{{selectedFunction}}</view>
+    </picker>
+
+    <text>手指选择:</text>
+    <picker mode="selector" range="{{fingerOptions}}" bindchange="onFingerChange">
+      <view class="picker">{{selectedFinger}}</view>
+    </picker>
+
+    <text>时间选择:</text>
+    <button bindtap="decreaseTime">减少</button>
+    <text>{{timeValue}}</text>
+    <button bindtap="increaseTime">增加</button>
+
+    <text>力度选择:</text>
+    <button bindtap="decreaseStrength">减少</button>
+    <text>{{strengthValue}}</text>
+    <button bindtap="increaseStrength">增加</button>
+
+    <button bindtap="startPause">开始/暂停</button>
+  </view>
+
+  <view class="status-info">
+    <text>训练主机型号: {{deviceModel}}</text>
+    <text>连接状态: {{connectionStatus}}</text>
+    <text>主机电量: {{batteryLevel}}%</text>
+  </view>
+
+  <text class="section-title">自选计划</text>
+  <view wx:for="{{customPlans}}" wx:key="index" bindtap="navigateToPlanConfig">
+    <text>{{item.name}}</text>
+  </view>
+  <button bindtap="addNewPlan">添加新计划</button>
+</view>
+<view>
+  <view wx:for="{{customPlans}}" wx:key="index" class="plan-item">
+    <text>{{item.name}}</text>
+    <button data-index="{{index}}" bindtap="deletePlan">删除</button>
+    <button data-index="{{index}}" bindtap="navigateToPlanConfig">编辑</button>
+  </view>
+</view>

@@ -1,0 +1,6 @@
+<view class="container">
+  <text class="title">设备介绍</text>
+  <text class="content">
+    本设备为仿生手蓝牙控制模块，支持多种指令协议（如E0、E1、E5等），用于控制手指动作、运行计划等功能。
+  </text>
+</view>

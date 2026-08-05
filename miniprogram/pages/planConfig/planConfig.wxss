@@ -1,0 +1,19 @@
+/* pages/planConfig/planConfig.wxss */
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.input {
+  margin-bottom: 15px;
+}
+
+.picker {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 15px;
+}

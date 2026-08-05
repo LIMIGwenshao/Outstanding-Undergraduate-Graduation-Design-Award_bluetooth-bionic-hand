@@ -1,0 +1,51 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/about/about",
+    "pages/guide/guide",
+    "pages/shop/shop",
+    "pages/shopDetail/shopDetail",
+    "pages/search/search",
+    "pages/typeList/typeList",
+    "pages/hotCity/hotCity",
+    "pages/faxian/faxian",
+    "pages/faxianDetail/faxianDetail",
+    "pages/food/food",
+    "pages/planConfig/planConfig"
+  ],
+  "window": {
+    "navigationBarTitleText": "蓝牙仿生手",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1296db",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "遥控器"
+      },
+      {
+        "pagePath": "pages/shop/shop",
+        "text": "力度调节"
+      },
+      {
+        "pagePath": "pages/faxian/faxian",
+        "text": "健康生活"
+      },
+      {
+        "pagePath": "pages/food/food",
+        "text": "更多"
+
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "需要定位权限以搜索蓝牙设备"
+    }
+  }
+}

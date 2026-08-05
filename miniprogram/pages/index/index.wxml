@@ -1,0 +1,71 @@
+<view class="container">
+  <!-- 蓝牙操作区域 -->
+  <button class="btn" bindtap="startBluetoothScan" type="primary">
+    搜索蓝牙设备
+  </button>
+  
+<view class="nav-buttons">
+  <button size="mini" bindtap="goToAbout">📘 设备介绍</button>
+  <button size="mini" bindtap="goToGuide">📖 使用方法</button>
+</view>
+
+  <!-- 设备列表 -->
+  <view wx:if="{{devices.length > 0}}" class="device-list">
+    <text class="list-title">可用设备：</text>
+    <block wx:for="{{devices}}" wx:key="deviceId">
+      <view class="device-item" bindtap="connectDevice" data-device-id="{{item.deviceId}}">
+        <!-- 显示设备名称，没有名称则显示ID -->
+        {{ item.name ? item.name : '未命名设备' }} 
+        <text class="device-id">({{ item.deviceId }})</text>
+      </view>
+    </block>
+  </view>
+
+  <!-- 已连接设备信息 -->
+  <view wx:if="{{connected}}" class="connected-info">
+    已连接设备：<text class="device-name">{{connectedDeviceName}}</text>
+  </view>
+
+  <!-- 数据发送区域 -->
+  <view class="send-area">
+    <input class="input-text" placeholder="输入发送数据" bindinput="handleInputChange" value="{{sendText}}" />
+    <button class="btn-send" bindtap="sendData" disabled="{{!connected}}">
+      发送
+    </button>
+  </view>
+  <view wx:if="{{connected}}" class="command-buttons">
+  <button type="primary" size="mini" bindtap="handleSendE000">读取设备信息</button>
+
+  <button type="primary" size="mini" bindtap="handleSendE100">获取设备状态</button>
+
+  <button type="primary"size="mini"bindtap="handleStartDevice">🚀 启动设备</button>
+
+  <button type="primary"size="mini"bindtap="stop">❗️ 停止运行
+  </button>
+
+  <!-- <button type="primary"size="mini"bindtap="handleHold">✋ 抓握
+  </button> -->
+
+  <button type="primary"size="mini"bindtap="handleEight">👆 分指</button>
+
+  <!-- <button type="primary"size="mini"bindtap="handleFree">👋 松开
+  </button> -->
+
+  <button type="primary"size="mini"bindtap="handleReStartDevice">🚀 升级重启设备</button>
+  
+  <button bindtap="uploadLogsToCloud" type="default">☁️ 上传日志</button>
+
+</view>
+
+  <!-- 日志显示区域 -->
+  <view class="log-container">
+    <text class="log-title">通信日志：</text>
+    <scroll-view class="log-box" scroll-y="true">
+      <block wx:for="{{logs}}" wx:key="index">
+        <view class="log-item">{{item}}</view>
+      </block>
+    </scroll-view>
+  </view>
+</view>
+
+

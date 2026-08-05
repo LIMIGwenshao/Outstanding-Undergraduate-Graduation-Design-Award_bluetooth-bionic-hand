@@ -1,0 +1,9 @@
+<view class="container">
+  <text class="title">使用方法</text>
+  <text class="content">
+    1. 启动蓝牙并连接设备\n
+    2. 点击按钮自动发送指令\n
+    3. 可使用“抓握”、“张开”等控制动作\n
+    4. 点击“读取设备信息”可查看当前状态
+  </text>
+</view>

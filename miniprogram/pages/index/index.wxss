@@ -1,0 +1,77 @@
+/* 页面容器 */
+.container {
+  padding: 20rpx;
+}
+/* 按钮样式 */
+.btn {
+  margin: 20rpx 0;
+  display: block;
+}
+/* 设备列表样式 */
+.device-list {
+  margin-bottom: 20rpx;
+}
+.list-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin: 10rpx 0;
+}
+.device-item {
+  padding: 15rpx;
+  border: 1px solid #ccc;
+  border-radius: 8rpx;
+  margin-bottom: 10rpx;
+  background-color: #f9f9f9;
+}
+.device-item .device-id {
+  font-size: 22rpx;
+  color: #999;
+}
+/* 已连接设备信息 */
+.connected-info {
+  margin: 10rpx 0;
+  font-size: 28rpx;
+  color: #0a0;
+}
+/* 发送区域样式 */
+.send-area {
+  display: flex;
+  margin: 20rpx 0;
+}
+.input-text {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 5rpx;
+  padding: 8rpx;
+  font-size: 28rpx;
+}
+.btn-send {
+  margin-left: 15rpx;
+}
+/* 日志区域样式 */
+.log-container {
+  margin-top: 20rpx;
+}
+.log-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+.log-box {
+  height: 400rpx;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  padding: 10rpx;
+}
+.log-item {
+  font-size: 24rpx;
+  line-height: 34rpx;
+  color: #333;
+}
+
+.command-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10rpx;
+  margin-top: 20rpx;
+}
